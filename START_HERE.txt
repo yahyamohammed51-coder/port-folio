@@ -1,0 +1,6 @@
+STEP 1: Open index.html in Chrome.
+STEP 2: Replace evidence/intro-video.mp4 with your video.
+STEP 3: Replace all 33 evidence files in evidence/certifications/01 to 11. Keep the same file names.
+STEP 4: Replace task evidence in evidence/tasks.
+STEP 5: Edit portfolio-links.js to add missing project URLs.
+STEP 6: Read README.txt before uploading to GitHub / Vercel.
