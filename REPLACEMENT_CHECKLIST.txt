@@ -1,0 +1,42 @@
+TASK 3 — REMAINING FILES & LINKS
+
+IBM EVIDENCE ADDED
+11 original IBM certificate images and 11 individual PowerPoint presentations.
+22 of the 33 mandatory certification evidence items are present. The remaining 11 are actual screen recording videos.
+
+SCREEN RECORDINGS STILL REQUIRED
+01 — AI Fundamentals: Foundations for Understanding AI
+    evidence/certifications/01/recording.mp4
+02 — AI Fundamentals: Language and Vision in AI
+    evidence/certifications/02/recording.mp4
+03 — AI Literacy
+    evidence/certifications/03/recording.mp4
+04 — AI-Enabled Applications for Customer Service
+    evidence/certifications/04/recording.mp4
+05 — Artificial Intelligence Fundamentals
+    evidence/certifications/05/recording.mp4
+06 — Craft Precise Prompts for AI Models
+    evidence/certifications/06/recording.mp4
+07 — Explore Emerging Tech
+    evidence/certifications/07/recording.mp4
+08 — Generative AI Essentials: Using LLMs to Work with Data
+    evidence/certifications/08/recording.mp4
+09 — Getting Started with Generative AI
+    evidence/certifications/09/recording.mp4
+10 — Make Agentic AI Work for You
+    evidence/certifications/10/recording.mp4
+11 — Retrieval-Augmented Generation for Enhanced AI Outputs
+    evidence/certifications/11/recording.mp4
+
+HOW TO REPLACE RECORDINGS
+Replace the placeholder MP4 using the same name. Set ready:true for its entry in PORTFOLIO_EVIDENCE inside portfolio-links.js. For large recordings use a publicly viewable or appropriately shared Google Drive link or unlisted YouTube URL and set ready:true. Check lecturer access. Do not submit placeholder videos as actual recordings.
+
+OTHER PENDING TASK 3 MATERIAL
+evidence/tasks/job-posting.pdf — selected Accenture Riga or EPAM Latvia job posting
+evidence/tasks/cover-letter.pdf — tailored cover letter
+evidence/tasks/profile-improvements.pdf — class-reviewed improvements evidence
+evidence/tasks/prototype-21-oct.pdf — actual prototype evidence
+evidence/tasks/prototype-28-oct.pdf — actual prototype evidence
+portfolio-links.js — fill missing interviewLive, interviewRepo, supportFullRepo, adminLive, adminRepo, prototype21Live, prototype21Repo, prototype28Live, prototype28Repo where applicable. Verify existing links.
+
+The existing CV, introduction video, photo, ATS screenshot, LinkedIn, GitHub, project presentations and all other original site sections remain unchanged. Check the CV's LinkedIn address if needed. Provide lecturer credentials privately, not in this public website.

@@ -1,6 +1,9 @@
-STEP 1: Open index.html in Chrome.
-STEP 2: Replace evidence/intro-video.mp4 with your video.
-STEP 3: Replace all 33 evidence files in evidence/certifications/01 to 11. Keep the same file names.
-STEP 4: Replace task evidence in evidence/tasks.
-STEP 5: Edit portfolio-links.js to add missing project URLs.
-STEP 6: Read README.txt before uploading to GitHub / Vercel.
+MOHAMMED YAHYA — TASK 3 PORTFOLIO (IBM EVIDENCE UPDATE)
+1. Extract ZIP and open index.html in Chrome. The original dark-blue template is unchanged.
+2. All 11 course certificate PNGs and original PPTX presentations are now included. Only the three required evidence types are shown for each course.
+3. Replace the 11 pending screen recordings and remaining task files according to REPLACEMENT_CHECKLIST.txt.
+4. Edit portfolio-links.js for missing project links and mark actual recordings ready:true.
+5. Upload all folder contents to GitHub with the folders intact; deploy on Vercel (Other, root ./, no build command, no environment variables).
+6. Check all final file links, video playback, lecturer access and privacy before submitting.
+
+Lightweight edition: intro video compressed; all 11 individual original PPTs and certificates retained. Optional combined PPT is supplied separately.
